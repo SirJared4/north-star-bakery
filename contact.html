@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | North Star Bakery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <a href="index.html" class="logo">
+            <img src="assets/bakery-logo_c.png" alt="North Star Bakery logo">
+        </a>
+
+        <div class="header-text">
+            <h1>North Star Bakery</h1>
+            <p>Freshly baked, locally loved.</p>
+        </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="contact-page">
+
+        <!-- CONTACT HERO -->
+        <section class="contact-hero">
+            <img src="assets/bakery-storefront_c.png"
+                 alt="North Star Bakery storefront">
+
+            <div class="contact-hero-overlay"></div>
+
+            <div class="contact-hero-content">
+                <span>WE'D LOVE TO HEAR FROM YOU</span>
+                <h2>Get in Touch</h2>
+                <p>
+                    Questions, special orders, or just want to say hello?
+                    We're happy to help.
+                </p>
+            </div>
+        </section>
+
+        <!-- INTRODUCTION -->
+        <section class="contact-intro">
+            <span class="section-label">LET'S CONNECT</span>
+            <h2>We're Here to Help.</h2>
+            <p>
+                Whether you're looking for your favorite baked goods,
+                planning a celebration, or have a question about our
+                bakery, reach out to us. We look forward to hearing from you.
+            </p>
+        </section>
+
+        <!-- CONTACT INFORMATION AND HOURS -->
+        <section class="contact-details">
+
+            <div class="contact-info-card">
+                <span class="section-label">COME SAY HELLO</span>
+                <h2>Visit North Star Bakery</h2>
+
+                <div class="contact-detail-item">
+                    <span class="contact-detail-icon">⌖</span>
+                    <div>
+                        <h3>Our Location</h3>
+                        <p>[Add bakery street address]</p>
+                        <p>[City, State, ZIP Code]</p>
+                    </div>
+                </div>
+
+                <div class="contact-detail-item">
+                    <span class="contact-detail-icon">☎</span>
+                    <div>
+                        <h3>Give Us a Call</h3>
+                        <p>[Add bakery phone number]</p>
+                    </div>
+                </div>
+
+                <div class="contact-detail-item">
+                    <span class="contact-detail-icon">✉</span>
+                    <div>
+                        <h3>Email Us</h3>
+                        <p>[Add bakery email address]</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-hours-card">
+                <span class="section-label">STOP BY SOMETIME</span>
+                <h2>Bakery Hours</h2>
+
+                <p class="hours-intro">
+                    Come visit us and enjoy something freshly baked.
+                </p>
+
+                <div class="hours-row">
+                    <span>Monday – Friday</span>
+                    <span>[Add hours]</span>
+                </div>
+
+                <div class="hours-row">
+                    <span>Saturday</span>
+                    <span>[Add hours]</span>
+                </div>
+
+                <div class="hours-row">
+                    <span>Sunday</span>
+                    <span>[Add hours]</span>
+                </div>
+
+                <p class="hours-note">
+                    Hours may vary on holidays and special occasions.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- CONTACT FORM -->
+        <section class="contact-form-section">
+
+            <div class="contact-form-heading">
+                <span class="section-label">SEND US A MESSAGE</span>
+                <h2>How Can We Help?</h2>
+                <p>
+                    Have a question or want to ask about a special order?
+                    Send us a message below.
+                </p>
+            </div>
+
+            <form class="bakery-contact-form"
+                  id="bakery-contact-form"
+                  action="#"
+                  method="post">
+
+                <div class="contact-form-row">
+
+                    <div class="contact-field">
+                        <label for="customer-name">Your Name</label>
+
+                        <input type="text"
+                               id="customer-name"
+                               name="name"
+                               placeholder="Enter your name"
+                               autocomplete="name"
+                               aria-describedby="name-error"
+                               required>
+
+                        <small id="name-error"
+                               class="field-error"
+                               aria-live="polite"></small>
+                    </div>
+
+                    <div class="contact-field">
+                        <label for="customer-email">Email Address</label>
+
+                        <input type="email"
+                               id="customer-email"
+                               name="email"
+                               placeholder="Enter your email"
+                               autocomplete="email"
+                               aria-describedby="email-error"
+                               required>
+
+                        <small id="email-error"
+                               class="field-error"
+                               aria-live="polite"></small>
+                    </div>
+
+                </div>
+
+                <div class="contact-field">
+                    <label for="message-topic">
+                        What Can We Help With?
+                    </label>
+
+                    <select id="message-topic"
+                            name="topic"
+                            aria-describedby="topic-error"
+                            required>
+
+                        <option value="">Choose a topic</option>
+                        <option value="general">General Question</option>
+                        <option value="product">Product Information</option>
+                        <option value="custom-cake">Custom Cake Order</option>
+                        <option value="special-order">Special Order</option>
+                        <option value="other">Something Else</option>
+
+                    </select>
+
+                    <small id="topic-error"
+                           class="field-error"
+                           aria-live="polite"></small>
+                </div>
+
+                <div class="contact-field">
+                    <label for="customer-message">
+                        Your Message
+                    </label>
+
+                    <textarea id="customer-message"
+                              name="message"
+                              rows="6"
+                              placeholder="Write your message here..."
+                              minlength="10"
+                              aria-describedby="message-error"
+                              required></textarea>
+
+                    <small id="message-error"
+                           class="field-error"
+                           aria-live="polite"></small>
+                </div>
+
+                <button type="submit" class="contact-submit-button">
+                    SEND MESSAGE
+                </button>
+
+                <div id="form-feedback"
+                     role="status"
+                     aria-live="polite"
+                     hidden></div>
+
+                <p class="form-note">
+                    This sample form needs a form service or website
+                    backend before it can deliver messages.
+                </p>
+
+            </form>
+        </section>
+
+        <!-- CLOSING SECTION -->
+        <section class="contact-closing">
+            <span class="section-label">
+                FRESHLY BAKED, LOCALLY LOVED
+            </span>
+
+            <h2>We Hope to See You Soon.</h2>
+
+            <p>
+                Thank you for being part of the North Star Bakery community.
+                There's always something delicious waiting for you.
+            </p>
+
+            <a href="products.html" class="story-button">
+                EXPLORE OUR PRODUCTS
+            </a>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
+        <p>Freshly baked, locally loved.</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="./script.js"></script>
+
+</body>
+</html>
+    <!-- JAVASCRIPT -->
+    <script src="./script.js"></script>
+
+</body>
+</html>

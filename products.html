@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | North Star Bakery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <a href="index.html" class="logo">
+            <img src="assets/bakery-logo_c.png" alt="North Star Bakery logo">
+        </a>
+
+        <div class="header-text">
+            <h1>North Star Bakery</h1>
+            <p>Freshly baked, locally loved.</p>
+        </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html" class="active">Products</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="products-page">
+
+        <!-- PRODUCTS HERO BANNER -->
+        <section class="products-hero">
+            <img src="assets/bakery-storefront_c.png"
+                 alt="The North Star Bakery storefront">
+
+            <div class="products-hero-overlay"></div>
+
+            <div class="products-hero-content">
+                <span>FRESH FROM OUR KITCHEN</span>
+                <h2>Our Products</h2>
+                <p>
+                    Made with care, baked fresh, and meant to be shared.
+                </p>
+            </div>
+        </section>
+
+        <!-- INTRODUCTION -->
+        <section class="products-intro">
+            <span class="section-label">A LITTLE SOMETHING FOR EVERYONE</span>
+            <h2>Find Your New Favorite</h2>
+            <p>
+                From the comfort of freshly baked bread to the sweetness
+                of a special celebration cake, explore the flavors that
+                make North Star Bakery a neighborhood favorite.
+            </p>
+        </section>
+
+        
+<!-- YOUR BAKERY FAVORITES -->
+<section class="favorites-summary">
+
+    <h3>Your Bakery Favorites</h3>
+
+    <p class="favorites-intro">
+        Save a little something for your next visit.
+    </p>
+
+    <ul id="favorites-list"></ul>
+
+    <p id="favorites-count" role="status">
+        Your favorite treats will appear here.
+    </p>
+
+    <p id="favorites-storage-note"></p>
+
+</section>
+
+
+        <!-- CATEGORY LINKS -->
+        <nav class="product-category-nav" aria-label="Product categories">
+            <a href="#breads">Breads</a>
+            <a href="#pastries">Pastries</a>
+            <a href="#cakes">Cakes</a>
+            <a href="#seasonal">Seasonal Favorites</a>
+        </nav>
+
+        <!-- BREADS -->
+        <section class="product-category" id="breads">
+            <div class="product-category-heading">
+                <span class="section-label">BAKED FRESH</span>
+                <h2>Freshly Baked Breads</h2>
+                <p>
+                    Handcrafted favorites with golden crusts and
+                    soft centers, perfect for any table.
+                </p>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card" data-product-id="signature-loaf">
+                    <img src="assets/bakery-signature-loaf_c.png"
+                         alt="North Star signature bread loaf">
+
+                    <div class="product-info">
+                        <h3>Signature Loaf</h3>
+                        <p>
+                            Our classic bakery loaf with a golden crust
+                            and a soft, satisfying center.
+                        </p>
+                        <span class="product-price">Estimated $5–$8</span>
+
+                        <button class="favorite-button"
+                                type="button"
+                                data-favorite="signature-loaf"
+                                aria-pressed="false">
+                            ♡ Add to Favorites
+                        </button>
+                    </div>
+                </article>
+
+                <article class="product-card" data-product-id="artisan-bread">
+                    <img src="assets/bakery-bread_c.png"
+                         alt="Freshly baked artisan bread">
+
+                    <div class="product-info">
+                        <h3>Artisan Bread</h3>
+                        <p>
+                            A hearty, rustic-style bread made for
+                            sandwiches, meals, and sharing.
+                        </p>
+                        <span class="product-price">Estimated $6–$10</span>
+
+                        <button class="favorite-button"
+                                type="button"
+                                data-favorite="artisan-bread"
+                                aria-pressed="false">
+                            ♡ Add to Favorites
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- PASTRIES -->
+        <section class="product-category" id="pastries">
+            <div class="product-category-heading">
+                <span class="section-label">SOMETHING SWEET</span>
+                <h2>Sweet & Handmade Pastries</h2>
+                <p>
+                    A little sweetness can make any day feel special.
+                </p>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card" data-product-id="pastry-selection">
+                    <img src="assets/bakery-feature-small_c.png"
+                         alt="Fresh bakery pastry">
+
+                    <div class="product-info">
+                        <h3>Bakery Pastry Selection</h3>
+                        <p>
+                            A delicious selection of sweet bakery treats,
+                            prepared fresh for you to enjoy.
+                        </p>
+                        <span class="product-price">Estimated $3–$6</span>
+
+                        <button class="favorite-button"
+                                type="button"
+                                data-favorite="pastry-selection"
+                                aria-pressed="false">
+                            ♡ Add to Favorites
+                        </button>
+                    </div>
+                </article>
+
+                <article class="product-card" data-product-id="specialty-treats">
+                    <img src="assets/bakery-feature-large_c.png"
+                         alt="North Star specialty bakery treat">
+
+                    <div class="product-info">
+                        <h3>Specialty Treats</h3>
+                        <p>
+                            Enjoy rotating bakery specialties made
+                            for everyday treats and sharing.
+                        </p>
+                        <span class="product-price">Estimated $3–$7</span>
+
+                        <button class="favorite-button"
+                                type="button"
+                                data-favorite="specialty-treats"
+                                aria-pressed="false">
+                            ♡ Add to Favorites
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CAKES -->
+        <section class="product-category" id="cakes">
+            <div class="product-category-heading">
+                <span class="section-label">MADE FOR CELEBRATING</span>
+                <h2>Cakes & Celebrations</h2>
+                <p>
+                    Make life's memorable moments a little sweeter
+                    with something made to celebrate.
+                </p>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card" data-product-id="celebration-cakes">
+                    <img src="assets/bakery-feature-large_c.png"
+                         alt="Bakery celebration cake">
+
+                    <div class="product-info">
+                        <h3>Celebration Cakes</h3>
+                        <p>
+                            A sweet centerpiece for birthdays,
+                            gatherings, and special occasions.
+                        </p>
+                        <span class="product-price">Estimated $25–$60</span>
+
+                        <button class="favorite-button"
+                                type="button"
+                                data-favorite="celebration-cakes"
+                                aria-pressed="false">
+                            ♡ Add to Favorites
+                        </button>
+                    </div>
+                </article>
+
+                <article class="product-card" data-product-id="custom-cakes">
+                    <img src="assets/bakery-feature-small_c.png"
+                         alt="Bakery specialty dessert">
+
+                    <div class="product-info">
+                        <h3>Custom Cakes</h3>
+                        <p>
+                            Contact us to discuss a cake created
+                            especially for your celebration.
+                        </p>
+                        <span class="product-price">Price varies by order</span>
+
+                        <button class="favorite-button"
+                                type="button"
+                                data-favorite="custom-cakes"
+                                aria-pressed="false">
+                            ♡ Add to Favorites
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="cake-inquiry">
+                <h3>Planning Something Special?</h3>
+                <p>
+                    Have a celebration coming up? We'd love to hear
+                    what you have in mind.
+                </p>
+                <a href="contact.html" class="story-button">
+                    ASK ABOUT A CAKE
+                </a>
+            </div>
+        </section>
+
+        <!-- SEASONAL FAVORITES -->
+        <section class="product-category seasonal-category" id="seasonal">
+            <div class="product-category-heading">
+                <span class="section-label">A LITTLE SOMETHING DIFFERENT</span>
+                <h2>Seasonal Favorites</h2>
+                <p>
+                    Discover special treats and rotating favorites
+                    inspired by the season.
+                </p>
+            </div>
+
+            <div class="seasonal-feature">
+                <img src="assets/bakery-feature-small_c.png"
+                     alt="Seasonal bakery special">
+
+                <div class="seasonal-feature-info">
+                    <h3>Fresh Seasonal Specials</h3>
+                    <p>
+                        From holiday-inspired treats to limited-time
+                        bakery creations, there's always something
+                        new to look forward to.
+                    </p>
+                    <a href="contact.html" class="story-button">
+                        ASK ABOUT OUR SPECIALS
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CLOSING MESSAGE -->
+        <section class="products-bottom">
+            <span class="section-label">MADE WITH CARE</span>
+            <h2>There's Always Something Fresh Waiting for You.</h2>
+            <p>
+                Have a question about our baked goods or want to plan
+                a special order? We'd be happy to hear from you.
+            </p>
+            <a href="contact.html" class="story-button">GET IN TOUCH</a>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
+        <p>Freshly baked, locally loved.</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
